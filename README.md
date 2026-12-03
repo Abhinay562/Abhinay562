@@ -1,74 +1,89 @@
-# 👋 Hey, I'm Ch. Abhinay
+<!-- Dark analytics portfolio theme -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Abhinay562/Abhinay562/main/profile-banner.svg" alt="Ch. Abhinay — Aspiring Data Analyst" width="100%" />
+</p>
 
-### 📊 Aspiring Data Analyst | Python • Data Visualization • Analytical Thinking
+<h1 align="center">Hey, I'm Ch. Abhinay 👋</h1>
+<h3 align="center">📊 Aspiring Data Analyst | Exploring Data • Building Solutions • Growing Every Day</h3>
 
-I’m a Computer Science graduate interested in using data to understand problems, discover patterns, and communicate useful insights. I enjoy building practical projects, exploring visualizations, and learning how data supports better decisions.
+<p align="center">
+  <a href="https://github.com/Abhinay562"><img src="https://img.shields.io/badge/GitHub-Abhinay562-111827?style=for-the-badge&logo=github" alt="GitHub"/></a>
+  <img src="https://img.shields.io/badge/Focus-Data%20Analytics-0891b2?style=for-the-badge" alt="Data Analytics"/>
+  <img src="https://img.shields.io/badge/Always-Learning-7c3aed?style=for-the-badge" alt="Always learning"/>
+</p>
 
 ---
 
-## 🧑‍💻 About Me
+## ✨ About Me
+
+I'm a Computer Science graduate interested in using data to understand problems, discover patterns, and communicate useful insights. I enjoy learning by building practical projects and improving my analytical and technical skills.
 
 - 🎓 Computer Science graduate
 - 📊 Interested in Data Analytics and Business Intelligence
-- 🐍 Building my Python skills through practical projects
-- 📈 Interested in dashboards, data visualization, and reporting
-- 🔍 Enjoy exploring problems and finding meaningful patterns
-- 🌱 Focused on continuous learning and hands-on practice
+- 🐍 Practising Python through hands-on projects
+- 📈 Exploring data visualization, dashboards, and reporting
+- 🌱 Currently strengthening my SQL and Excel foundations
 
-## 🛠️ Skills & Tools
+## 🧰 Skills & Tools
 
-**Programming & Development**
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</p>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+**Currently learning**
 
-**Currently Developing**
-
-![SQL](https://img.shields.io/badge/SQL-learning-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Microsoft Excel](https://img.shields.io/badge/Excel-learning-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-
-*I'm actively building hands-on experience with SQL and Excel, and will update this section as my skills grow.*
-
----
+<p>
+  <img src="https://img.shields.io/badge/SQL-Learning-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL learning"/>
+  <img src="https://img.shields.io/badge/Excel-Learning-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel learning"/>
+  <img src="https://img.shields.io/badge/Power%20BI-Exploring-F2C811?style=for-the-badge&logo=powerbi&logoColor=111827" alt="Power BI exploring"/>
+</p>
 
 ## 🚀 Featured Projects
 
-### 📈 GDP Data Dashboard
-An interactive Streamlit dashboard for exploring and visualizing GDP-related data.
+<table>
+  <tr>
+    <td width="50%">
+      <h3>👄 LIPVOICE</h3>
+      <p>A Flutter-based lip-reading and speech application exploring assistive communication.</p>
+      <a href="https://github.com/Abhinay562/LIPVOICE">View repository →</a>
+    </td>
+    <td width="50%">
+      <h3>🔎 Forgotten Item Reminder</h3>
+      <p>A computer-vision project designed to help remind users about objects they may leave behind.</p>
+      <a href="https://github.com/Abhinay562/Forgotten-Item-Remainder">View repository →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3>🎙️ Vision-Driven Interface</h3>
+      <p>An experimental project exploring vision-based mouse and keyboard interaction with voice assistance.</p>
+      <a href="https://github.com/Abhinay562/Vision-Driven-Interface-for-Mouse-and-Keyboard-with-Voice-Assistance-using-Ai">View repository →</a>
+    </td>
+    <td width="50%">
+      <h3>📊 GitHub Portfolio</h3>
+      <p>This profile is where I share my learning journey, experiments, and project work.</p>
+      <a href="https://github.com/Abhinay562">Explore my GitHub →</a>
+    </td>
+  </tr>
+</table>
 
-[**View Repository →**](https://github.com/Abhinay562/gdp-dashboard)
+## 🎯 Learning Roadmap
 
-### 👄 LIPVOICE
-An assistive-technology project exploring lip-reading-based communication through text and speech.
-
-[**View Repository →**](https://github.com/Abhinay562/LIPVOICE)
-
-### 📱 LipReading Android App
-An Android application project integrating a lip-reading model, with video capture/upload, prediction history, and a Flask-based processing backend.
-
-[**View Repository →**](https://github.com/Abhinay562/major_pro_lip)
-
----
-
-## 📚 What I'm Learning
-
-- SQL and database fundamentals
-- Excel for data analysis
-- Python for data manipulation
-- Exploratory Data Analysis (EDA)
-- Data visualization and dashboard development
-- Statistics and analytical thinking
-
-## 🎯 My Goal
-
-To grow into a skilled Data Analyst who can turn raw data into clear, actionable insights and help people make informed, data-driven decisions.
+- [ ] Strengthen SQL queries and database concepts
+- [ ] Practise Excel for data cleaning and analysis
+- [ ] Learn exploratory data analysis with Python
+- [ ] Build clear, useful data visualizations and dashboards
+- [ ] Complete end-to-end analytics projects with documented insights
 
 ## 🤝 Let's Connect
 
-- 💻 GitHub: [@Abhinay562](https://github.com/Abhinay562)
+<p>
+  <a href="https://github.com/Abhinay562"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
+  <!-- Add your LinkedIn URL here when ready -->
+</p>
 
----
-
-<p align="center"><i>“Turning data into insights, and insights into impact.”</i></p>
+<p align="center"><i>“Dream big. Analyze deeper. Build better.”</i></p>
+<p align="center">⭐ Thanks for visiting my profile!</p>
