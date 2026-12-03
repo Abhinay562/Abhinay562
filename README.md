@@ -7,6 +7,14 @@
 <h3 align="center">📊 Aspiring Data Analyst | Exploring Data • Building Solutions • Growing Every Day</h3>
 
 <p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1100&color=22D3EE&center=true&vCenter=true&width=650&lines=Aspiring+Data+Analyst;Python+%7C+SQL+%7C+Excel;Learning+Data+Visualization;Turning+Data+into+Insights" alt="Animated typing headline" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Abhinay562/Abhinay562/main/animated-analytics.svg" alt="Animated data bars and chart line" width="90%" />
+</p>
+
+<p align="center">
   <a href="https://github.com/Abhinay562"><img src="https://img.shields.io/badge/GitHub-Abhinay562-111827?style=for-the-badge&logo=github" alt="GitHub"/></a>
   <img src="https://img.shields.io/badge/Focus-Data%20Analytics-0891b2?style=for-the-badge" alt="Data Analytics"/>
   <img src="https://img.shields.io/badge/Always-Learning-7c3aed?style=for-the-badge" alt="Always learning"/>
@@ -94,7 +102,7 @@ I'm a Computer Science graduate interested in using data to understand problems,
 ## 🤝 Let's Connect
 
 <p>
-  <a href="https://github.com/Abhinay562"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
+  <a href="https://github.com/Abhinay562"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub Follow"/></a>
   <!-- Add your LinkedIn URL here when ready -->
 </p>
 
