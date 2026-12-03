@@ -45,10 +45,10 @@ An assistive-technology project exploring lip-reading-based communication throug
 
 [**View Repository →**](https://github.com/Abhinay562/LIPVOICE)
 
-### 🔍 Forgotten Item Reminder
-A computer-vision project designed to recognize everyday objects and help people remember their belongings.
+### 📱 LipReading Android App
+An Android application project integrating a lip-reading model, with video capture/upload, prediction history, and a Flask-based processing backend.
 
-[**View Repository →**](https://github.com/Abhinay562/Forgotten-Item-Remainder)
+[**View Repository →**](https://github.com/Abhinay562/major_pro_lip)
 
 ---
 
